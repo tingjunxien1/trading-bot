@@ -32681,3 +32681,26 @@
 [2026-11-29 19:28:07][INFO] Saved. Run complete.
 
 [2026-11-29 19:28:07][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-11-30 01:31:20][INFO] ====================================================================
+[2026-11-30 01:31:20][INFO] RUN #1516 START
+[2026-11-30 01:31:20][INFO] Market data: 50 coins from coingecko
+[2026-11-30 01:31:20][INFO] Source: coingecko | Coins: 50 | F&G: 19 (Extreme Fear)
+[2026-11-30 01:31:20][INFO] --- EXIT CHECK ---
+[2026-11-30 01:31:20][INFO]   ❌ SHORT CLOSE M        @ $      0.7787  pnl=$-32.53 (-12.51%)  [SHORT_STOP_LOSS (-12.51%)]
+[2026-11-30 01:31:20][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-11-30 01:31:20][INFO] --- LONG ENTRY CHECK (2/3) ---
+[2026-11-30 01:31:20][INFO]   📈 LONG  OPEN  RAIN     @ $      0.0030  val=$255.83  score=26.07
+[2026-11-30 01:31:21][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-11-30 01:31:21][INFO] --- SHORT ENTRY CHECK (1/2) ---
+[2026-11-30 01:31:21][INFO] ────────────────────────────────────────────────────────────────────
+[2026-11-30 01:31:21][INFO] EQUITY  $2,186.35  (+9.317%)  P&L $+186.35
+[2026-11-30 01:31:21][INFO] CASH    $1,057.08  |  Drawdown -14.96%  |  Win 39%
+[2026-11-30 01:31:21][INFO] LONGS: 3  SHORTS: 1  TOTAL TRADES: 88
+[2026-11-30 01:31:21][INFO]   📈 LONG  FIGR_HELOC entry=$1.0360  now=$1.0560  pnl=+1.93%
+[2026-11-30 01:31:21][INFO]   📈 LONG  UNI      entry=$4.6800  now=$4.6400  pnl=-0.85%
+[2026-11-30 01:31:21][INFO]   📈 LONG  RAIN     entry=$0.0030  now=$0.0030  pnl=+0.00%
+[2026-11-30 01:31:21][INFO]   📉 SHORT LAB      entry=$6.5500  now=$6.5500  pnl=+0.00%
+[2026-11-30 01:31:21][INFO] ====================================================================
+[2026-11-30 01:31:21][INFO] Saved. Run complete.
+
+[2026-11-30 01:31:21][INFO] Notification sent → topic=chris-trading-2026 status=200
