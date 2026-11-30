@@ -32704,3 +32704,29 @@
 [2026-11-30 01:31:21][INFO] Saved. Run complete.
 
 [2026-11-30 01:31:21][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-11-30 10:57:33][INFO] ====================================================================
+[2026-11-30 10:57:33][INFO] RUN #1517 START
+[2026-11-30 10:57:33][INFO] Market data: 50 coins from coingecko
+[2026-11-30 10:57:33][INFO] Source: coingecko | Coins: 50 | F&G: 19 (Extreme Fear)
+[2026-11-30 10:57:33][INFO] --- EXIT CHECK ---
+[2026-11-30 10:57:33][INFO]   ❌ LONG  CLOSE RAIN     @ $      0.0026  pnl=$-33.33 (-12.94%)  [STOP_LOSS (-12.94%)]
+[2026-11-30 10:57:34][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-11-30 10:57:34][INFO] --- LONG ENTRY CHECK (2/3) ---
+[2026-11-30 10:57:34][INFO]   📈 LONG  OPEN  RAIN     @ $      0.0026  val=$252.14  score=18.11
+[2026-11-30 10:57:34][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-11-30 10:57:34][INFO] --- SHORT ENTRY CHECK (1/2) ---
+[2026-11-30 10:57:34][INFO]   📉 SHORT OPEN  XMR      @ $    389.1500  val=$252.14  score=-4.22
+[2026-11-30 10:57:34][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-11-30 10:57:34][INFO] ────────────────────────────────────────────────────────────────────
+[2026-11-30 10:57:34][INFO] EQUITY  $2,154.56  (+7.728%)  P&L $+154.56
+[2026-11-30 10:57:34][INFO] CASH    $774.80  |  Drawdown -14.96%  |  Win 39%
+[2026-11-30 10:57:34][INFO] LONGS: 3  SHORTS: 2  TOTAL TRADES: 90
+[2026-11-30 10:57:34][INFO]   📈 LONG  FIGR_HELOC entry=$1.0360  now=$1.0560  pnl=+1.93%
+[2026-11-30 10:57:34][INFO]   📈 LONG  UNI      entry=$4.6800  now=$4.6800  pnl=+0.00%
+[2026-11-30 10:57:34][INFO]   📈 LONG  RAIN     entry=$0.0026  now=$0.0026  pnl=+0.00%
+[2026-11-30 10:57:34][INFO]   📉 SHORT LAB      entry=$6.5500  now=$6.5500  pnl=+0.00%
+[2026-11-30 10:57:34][INFO]   📉 SHORT XMR      entry=$389.1500  now=$389.1500  pnl=+0.00%
+[2026-11-30 10:57:34][INFO] ====================================================================
+[2026-11-30 10:57:34][INFO] Saved. Run complete.
+
+[2026-11-30 10:57:34][INFO] Notification sent → topic=chris-trading-2026 status=200
