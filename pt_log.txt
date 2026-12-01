@@ -32752,3 +32752,28 @@
 [2026-11-30 23:56:26][INFO] Saved. Run complete.
 
 [2026-11-30 23:56:27][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-12-01 14:28:42][INFO] ====================================================================
+[2026-12-01 14:28:42][INFO] RUN #1519 START
+[2026-12-01 14:28:43][INFO] Market data: 50 coins from coingecko
+[2026-12-01 14:28:43][INFO] Source: coingecko | Coins: 50 | F&G: 12 (Extreme Fear)
+[2026-12-01 14:28:43][INFO] --- EXIT CHECK ---
+[2026-12-01 14:28:43][INFO]   ❌ LONG  CLOSE RAIN     @ $      0.0023  pnl=$-33.01 (-13.00%)  [STOP_LOSS (-13.00%)]
+[2026-12-01 14:28:43][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-12-01 14:28:43][INFO] --- LONG ENTRY CHECK (2/3) ---
+[2026-12-01 14:28:43][INFO]   📈 LONG  OPEN  BTW      @ $      2.1700  val=$249.50  score=18.60
+[2026-12-01 14:28:43][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-12-01 14:28:43][INFO] --- SHORT ENTRY CHECK (2/2) ---
+[2026-12-01 14:28:43][INFO]   Max shorts (2) reached.
+[2026-12-01 14:28:43][INFO] ────────────────────────────────────────────────────────────────────
+[2026-12-01 14:28:43][INFO] EQUITY  $2,132.19  (+6.609%)  P&L $+132.19
+[2026-12-01 14:28:43][INFO] CASH    $744.19  |  Drawdown -14.96%  |  Win 38%
+[2026-12-01 14:28:43][INFO] LONGS: 3  SHORTS: 2  TOTAL TRADES: 91
+[2026-12-01 14:28:43][INFO]   📈 LONG  FIGR_HELOC entry=$1.0360  now=$1.0450  pnl=+0.87%
+[2026-12-01 14:28:43][INFO]   📈 LONG  UNI      entry=$4.6800  now=$4.9100  pnl=+4.92%
+[2026-12-01 14:28:43][INFO]   📈 LONG  BTW      entry=$2.1700  now=$2.1700  pnl=+0.00%
+[2026-12-01 14:28:43][INFO]   📉 SHORT LAB      entry=$6.5500  now=$6.5500  pnl=+0.00%
+[2026-12-01 14:28:43][INFO]   📉 SHORT XMR      entry=$389.1500  now=$386.6500  pnl=+0.64%
+[2026-12-01 14:28:43][INFO] ====================================================================
+[2026-12-01 14:28:43][INFO] Saved. Run complete.
+
+[2026-12-01 14:28:43][INFO] Notification sent → topic=chris-trading-2026 status=200

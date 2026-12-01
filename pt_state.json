@@ -1,12 +1,12 @@
 {
   "account": {
     "starting_capital": 2000.0,
-    "cash": 774.7951,
-    "equity": 2149.5827,
+    "cash": 744.1867,
+    "equity": 2132.1891,
     "peak_equity": 2372.4752,
     "max_drawdown_pct": -14.9641,
-    "total_pnl": 149.5827,
-    "total_pnl_pct": 7.4791
+    "total_pnl": 132.1891,
+    "total_pnl_pct": 6.6095
   },
   "longs": {
     "FIGR_HELOC": {
@@ -29,7 +29,7 @@
       "direction": "LONG",
       "name": "Uniswap",
       "entry_price": 4.68,
-      "current_price": 4.82,
+      "current_price": 4.91,
       "quantity": 51.21118,
       "cost_basis": 239.6683,
       "fee_open": 0.2397,
@@ -37,25 +37,25 @@
       "take_profit": 5.382,
       "score": 4.361,
       "c24h_entry": 7.46848,
-      "pnl_pct": 2.991,
-      "pnl_usd": 7.1696,
+      "pnl_pct": 4.915,
+      "pnl_usd": 11.7786,
       "opened_at": "2026-11-21 19:37:03"
     },
-    "RAIN": {
+    "BTW": {
       "direction": "LONG",
-      "name": "Rain",
-      "entry_price": 0.00264205,
-      "current_price": 0.00257533,
-      "quantity": 95434.30563388,
-      "cost_basis": 252.1422,
-      "fee_open": 0.2521,
-      "stop_loss": 0.00245711,
-      "take_profit": 0.00303836,
-      "score": 18.113,
-      "c24h_entry": 33.86593,
-      "pnl_pct": -2.525,
-      "pnl_usd": -6.3674,
-      "opened_at": "2026-11-30 10:57:34"
+      "name": "Bitway",
+      "entry_price": 2.17,
+      "current_price": 2.17,
+      "quantity": 114.97480009,
+      "cost_basis": 249.4953,
+      "fee_open": 0.2495,
+      "stop_loss": 2.0181,
+      "take_profit": 2.4955,
+      "score": 18.601,
+      "c24h_entry": 30.87611,
+      "pnl_pct": 0.0,
+      "pnl_usd": 0.0,
+      "opened_at": "2026-12-01 14:28:43"
     }
   },
   "shorts": {
@@ -79,7 +79,7 @@
       "direction": "SHORT",
       "name": "Monero",
       "entry_price": 389.15,
-      "current_price": 394.19,
+      "current_price": 386.65,
       "quantity": 0.64793064,
       "cost_basis": 252.1422,
       "fee_open": 0.2521,
@@ -87,8 +87,8 @@
       "take_profit": 330.7775,
       "score": -4.222,
       "c24h_entry": -7.14942,
-      "pnl_pct": -1.295,
-      "pnl_usd": -3.2656,
+      "pnl_pct": 0.642,
+      "pnl_usd": 1.6198,
       "opened_at": "2026-11-30 10:57:34"
     }
   },
@@ -2192,21 +2192,33 @@
       "c24h": -7.14942,
       "reason": "Bearish momentum score -4.22 | 24h -7.15%",
       "timestamp": "2026-11-30 10:57:34"
+    },
+    {
+      "action": "LONG_CLOSE",
+      "symbol": "RAIN",
+      "price": 0.0022985,
+      "value": 219.3558,
+      "pnl_usd": -33.0058,
+      "pnl_pct": -13.003,
+      "fee": 0.2194,
+      "opened_at": "2026-11-30 10:57:34",
+      "reason": "STOP_LOSS (-13.00%)",
+      "timestamp": "2026-12-01 14:28:43"
+    },
+    {
+      "action": "LONG_OPEN",
+      "symbol": "BTW",
+      "price": 2.17,
+      "qty": 114.97480009,
+      "value": 249.5,
+      "fee": 0.2495,
+      "score": 18.601,
+      "c24h": 30.87611,
+      "reason": "Bullish momentum score 18.60 | 24h +30.88%",
+      "timestamp": "2026-12-01 14:28:43"
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-10-20 11:58",
-      "equity": 2199.1369
-    },
-    {
-      "ts": "2026-10-20 11:58",
-      "equity": 2199.1369
-    },
-    {
-      "ts": "2026-10-20 16:38",
-      "equity": 2217.7459
-    },
     {
       "ts": "2026-10-20 16:38",
       "equity": 2217.7459
@@ -4194,16 +4206,28 @@
     {
       "ts": "2026-11-30 23:56",
       "equity": 2149.5827
+    },
+    {
+      "ts": "2026-12-01 14:28",
+      "equity": 2132.658
+    },
+    {
+      "ts": "2026-12-01 14:28",
+      "equity": 2132.4386
+    },
+    {
+      "ts": "2026-12-01 14:28",
+      "equity": 2132.1891
     }
   ],
   "stats": {
-    "total_trades": 90,
+    "total_trades": 91,
     "winning_trades": 33,
-    "losing_trades": 52,
-    "total_fees_paid": 56.6062,
-    "runs": 1518,
+    "losing_trades": 53,
+    "total_fees_paid": 57.0751,
+    "runs": 1519,
     "created_at": "2026-06-08 00:00:00",
-    "last_run": "2026-11-30 23:56:26",
+    "last_run": "2026-12-01 14:28:42",
     "best_trade_pct": 55.653,
     "worst_trade_pct": -33.628,
     "active_strategy": "long_short_momentum_v1",
