@@ -32799,3 +32799,25 @@
 [2026-12-02 12:35:24][INFO] Saved. Run complete.
 
 [2026-12-02 12:35:24][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-12-03 15:33:45][INFO] ====================================================================
+[2026-12-03 15:33:45][INFO] RUN #1521 START
+[2026-12-03 15:33:45][INFO] Market data: 50 coins from coingecko
+[2026-12-03 15:33:45][INFO] Source: coingecko | Coins: 50 | F&G: 13 (Extreme Fear)
+[2026-12-03 15:33:45][INFO] --- EXIT CHECK ---
+[2026-12-03 15:33:45][INFO] --- LONG ENTRY CHECK (3/3) ---
+[2026-12-03 15:33:45][INFO]   Max longs (3) reached.
+[2026-12-03 15:33:45][INFO] --- SHORT ENTRY CHECK (2/2) ---
+[2026-12-03 15:33:45][INFO]   Max shorts (2) reached.
+[2026-12-03 15:33:45][INFO] ────────────────────────────────────────────────────────────────────
+[2026-12-03 15:33:45][INFO] EQUITY  $2,171.50  (+8.575%)  P&L $+171.50
+[2026-12-03 15:33:45][INFO] CASH    $744.19  |  Drawdown -14.96%  |  Win 38%
+[2026-12-03 15:33:45][INFO] LONGS: 3  SHORTS: 2  TOTAL TRADES: 91
+[2026-12-03 15:33:45][INFO]   📈 LONG  FIGR_HELOC entry=$1.0360  now=$1.0550  pnl=+1.83%
+[2026-12-03 15:33:45][INFO]   📈 LONG  UNI      entry=$4.6800  now=$4.6300  pnl=-1.07%
+[2026-12-03 15:33:45][INFO]   📈 LONG  BTW      entry=$2.1700  now=$2.4000  pnl=+10.60%
+[2026-12-03 15:33:45][INFO]   📉 SHORT LAB      entry=$6.5500  now=$6.5500  pnl=+0.00%
+[2026-12-03 15:33:45][INFO]   📉 SHORT XMR      entry=$389.1500  now=$348.1900  pnl=+10.53%
+[2026-12-03 15:33:45][INFO] ====================================================================
+[2026-12-03 15:33:45][INFO] Saved. Run complete.
+
+[2026-12-03 15:33:45][INFO] Notification sent → topic=chris-trading-2026 status=200

@@ -2,18 +2,18 @@
   "account": {
     "starting_capital": 2000.0,
     "cash": 744.1867,
-    "equity": 2155.8663,
+    "equity": 2171.4967,
     "peak_equity": 2372.4752,
     "max_drawdown_pct": -14.9641,
-    "total_pnl": 155.8663,
-    "total_pnl_pct": 7.7933
+    "total_pnl": 171.4967,
+    "total_pnl_pct": 8.5748
   },
   "longs": {
     "FIGR_HELOC": {
       "direction": "LONG",
       "name": "Figure Heloc",
       "entry_price": 1.036,
-      "current_price": 1.056,
+      "current_price": 1.055,
       "quantity": 228.30976824,
       "cost_basis": 236.5289,
       "fee_open": 0.2365,
@@ -21,15 +21,15 @@
       "take_profit": 1.1914,
       "score": 3.556,
       "c24h_entry": 3.3411576208606997,
-      "pnl_pct": 1.931,
-      "pnl_usd": 4.5662,
+      "pnl_pct": 1.834,
+      "pnl_usd": 4.3379,
       "opened_at": "2026-06-19 22:38:57"
     },
     "UNI": {
       "direction": "LONG",
       "name": "Uniswap",
       "entry_price": 4.68,
-      "current_price": 4.92,
+      "current_price": 4.63,
       "quantity": 51.21118,
       "cost_basis": 239.6683,
       "fee_open": 0.2397,
@@ -37,15 +37,15 @@
       "take_profit": 5.382,
       "score": 4.361,
       "c24h_entry": 7.46848,
-      "pnl_pct": 5.128,
-      "pnl_usd": 12.2907,
+      "pnl_pct": -1.068,
+      "pnl_usd": -2.5606,
       "opened_at": "2026-11-21 19:37:03"
     },
     "BTW": {
       "direction": "LONG",
       "name": "Bitway",
       "entry_price": 2.17,
-      "current_price": 2.34,
+      "current_price": 2.4,
       "quantity": 114.97480009,
       "cost_basis": 249.4953,
       "fee_open": 0.2495,
@@ -53,8 +53,8 @@
       "take_profit": 2.4955,
       "score": 18.601,
       "c24h_entry": 30.87611,
-      "pnl_pct": 7.834,
-      "pnl_usd": 19.5457,
+      "pnl_pct": 10.599,
+      "pnl_usd": 26.4442,
       "opened_at": "2026-12-01 14:28:43"
     }
   },
@@ -79,7 +79,7 @@
       "direction": "SHORT",
       "name": "Monero",
       "entry_price": 389.15,
-      "current_price": 384.94,
+      "current_price": 348.19,
       "quantity": 0.64793064,
       "cost_basis": 252.1422,
       "fee_open": 0.2521,
@@ -87,8 +87,8 @@
       "take_profit": 330.7775,
       "score": -4.222,
       "c24h_entry": -7.14942,
-      "pnl_pct": 1.082,
-      "pnl_usd": 2.7278,
+      "pnl_pct": 10.526,
+      "pnl_usd": 26.5392,
       "opened_at": "2026-11-30 10:57:34"
     }
   },
@@ -2220,18 +2220,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-10-20 20:15",
-      "equity": 2237.3726
-    },
-    {
-      "ts": "2026-10-20 20:15",
-      "equity": 2237.3726
-    },
-    {
-      "ts": "2026-10-20 23:16",
-      "equity": 2238.1182
-    },
-    {
       "ts": "2026-10-20 23:16",
       "equity": 2237.6619
     },
@@ -4218,6 +4206,18 @@
     {
       "ts": "2026-12-02 12:35",
       "equity": 2155.8663
+    },
+    {
+      "ts": "2026-12-03 15:33",
+      "equity": 2171.4967
+    },
+    {
+      "ts": "2026-12-03 15:33",
+      "equity": 2171.4967
+    },
+    {
+      "ts": "2026-12-03 15:33",
+      "equity": 2171.4967
     }
   ],
   "stats": {
@@ -4225,9 +4225,9 @@
     "winning_trades": 33,
     "losing_trades": 53,
     "total_fees_paid": 57.0751,
-    "runs": 1520,
+    "runs": 1521,
     "created_at": "2026-06-08 00:00:00",
-    "last_run": "2026-12-02 12:35:23",
+    "last_run": "2026-12-03 15:33:45",
     "best_trade_pct": 55.653,
     "worst_trade_pct": -33.628,
     "active_strategy": "long_short_momentum_v1",
