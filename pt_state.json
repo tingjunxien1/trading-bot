@@ -2,11 +2,11 @@
   "account": {
     "starting_capital": 2000.0,
     "cash": 1304.1578,
-    "equity": 2222.8398,
+    "equity": 2217.2235,
     "peak_equity": 2372.4752,
     "max_drawdown_pct": -14.9641,
-    "total_pnl": 222.8398,
-    "total_pnl_pct": 11.142
+    "total_pnl": 217.2235,
+    "total_pnl_pct": 10.8612
   },
   "longs": {
     "FIGR_HELOC": {
@@ -47,7 +47,7 @@
       "direction": "SHORT",
       "name": "Uniswap",
       "entry_price": 4.11,
-      "current_price": 3.72,
+      "current_price": 3.81,
       "quantity": 62.40392277,
       "cost_basis": 256.4801,
       "fee_open": 0.2565,
@@ -55,8 +55,8 @@
       "take_profit": 3.4935,
       "score": -4.51,
       "c24h_entry": -8.65973,
-      "pnl_pct": 9.489,
-      "pnl_usd": 24.3375,
+      "pnl_pct": 7.299,
+      "pnl_usd": 18.7212,
       "opened_at": "2026-12-04 17:40:31"
     }
   },
@@ -2236,18 +2236,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-10-22 00:05",
-      "equity": 2232.7948
-    },
-    {
-      "ts": "2026-10-22 00:05",
-      "equity": 2232.7948
-    },
-    {
-      "ts": "2026-10-22 05:09",
-      "equity": 2213.8661
-    },
-    {
       "ts": "2026-10-22 05:09",
       "equity": 2213.8661
     },
@@ -4234,6 +4222,18 @@
     {
       "ts": "2026-12-05 23:46",
       "equity": 2222.8398
+    },
+    {
+      "ts": "2026-12-06 05:34",
+      "equity": 2217.2235
+    },
+    {
+      "ts": "2026-12-06 05:34",
+      "equity": 2217.2235
+    },
+    {
+      "ts": "2026-12-06 05:34",
+      "equity": 2217.2235
     }
   ],
   "stats": {
@@ -4241,9 +4241,9 @@
     "winning_trades": 35,
     "losing_trades": 54,
     "total_fees_paid": 58.1079,
-    "runs": 1527,
+    "runs": 1528,
     "created_at": "2026-06-08 00:00:00",
-    "last_run": "2026-12-05 23:46:01",
+    "last_run": "2026-12-06 05:34:27",
     "best_trade_pct": 55.653,
     "worst_trade_pct": -33.628,
     "active_strategy": "long_short_momentum_v1",
