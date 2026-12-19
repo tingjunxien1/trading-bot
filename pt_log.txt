@@ -33636,3 +33636,26 @@
 [2026-12-19 15:59:08][INFO] Saved. Run complete.
 
 [2026-12-19 15:59:08][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-12-19 19:39:54][INFO] ====================================================================
+[2026-12-19 19:39:54][INFO] RUN #1562 START
+[2026-12-19 19:39:55][INFO] Market data: 50 coins from coingecko
+[2026-12-19 19:39:55][INFO] Source: coingecko | Coins: 50 | F&G: 12 (Extreme Fear)
+[2026-12-19 19:39:55][INFO] --- EXIT CHECK ---
+[2026-12-19 19:39:55][INFO] --- LONG ENTRY CHECK (3/3) ---
+[2026-12-19 19:39:55][INFO]   Max longs (3) reached.
+[2026-12-19 19:39:55][INFO] --- SHORT ENTRY CHECK (1/2) ---
+[2026-12-19 19:39:55][INFO]   📉 SHORT OPEN  BTW      @ $      3.3800  val=$255.79  score=-4.65
+[2026-12-19 19:39:55][INFO] Notification sent → topic=chris-trading-2026 status=200
+[2026-12-19 19:39:55][INFO] ────────────────────────────────────────────────────────────────────
+[2026-12-19 19:39:55][INFO] EQUITY  $2,185.95  (+9.298%)  P&L $+185.95
+[2026-12-19 19:39:55][INFO] CASH    $774.99  |  Drawdown -14.96%  |  Win 39%
+[2026-12-19 19:39:55][INFO] LONGS: 3  SHORTS: 2  TOTAL TRADES: 95
+[2026-12-19 19:39:55][INFO]   📈 LONG  FIGR_HELOC entry=$1.0360  now=$1.0420  pnl=+0.58%
+[2026-12-19 19:39:55][INFO]   📈 LONG  HYPE     entry=$66.4700  now=$66.6900  pnl=+0.33%
+[2026-12-19 19:39:55][INFO]   📈 LONG  PEPE     entry=$0.0000  now=$0.0000  pnl=+5.05%
+[2026-12-19 19:39:55][INFO]   📉 SHORT LAB      entry=$6.5500  now=$6.5500  pnl=+0.00%
+[2026-12-19 19:39:55][INFO]   📉 SHORT BTW      entry=$3.3800  now=$3.3800  pnl=+0.00%
+[2026-12-19 19:39:55][INFO] ====================================================================
+[2026-12-19 19:39:55][INFO] Saved. Run complete.
+
+[2026-12-19 19:39:55][INFO] Notification sent → topic=chris-trading-2026 status=200
