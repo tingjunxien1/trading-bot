@@ -2,11 +2,11 @@
   "account": {
     "starting_capital": 2000.0,
     "cash": 774.9854,
-    "equity": 2182.357,
+    "equity": 2185.0365,
     "peak_equity": 2372.4752,
     "max_drawdown_pct": -14.9641,
-    "total_pnl": 182.357,
-    "total_pnl_pct": 9.1179
+    "total_pnl": 185.0365,
+    "total_pnl_pct": 9.2518
   },
   "longs": {
     "FIGR_HELOC": {
@@ -29,7 +29,7 @@
       "direction": "LONG",
       "name": "Hyperliquid",
       "entry_price": 66.47,
-      "current_price": 69.03,
+      "current_price": 69.73,
       "quantity": 3.82785945,
       "cost_basis": 254.4378,
       "fee_open": 0.2544,
@@ -37,8 +37,8 @@
       "take_profit": 76.4405,
       "score": 5.313,
       "c24h_entry": 5.82687,
-      "pnl_pct": 3.851,
-      "pnl_usd": 9.7993,
+      "pnl_pct": 4.904,
+      "pnl_usd": 12.4788,
       "opened_at": "2026-12-19 00:03:33"
     },
     "PEPE": {
@@ -2316,18 +2316,6 @@
   ],
   "equity_curve": [
     {
-      "ts": "2026-11-03 05:57",
-      "equity": 2040.2597
-    },
-    {
-      "ts": "2026-11-03 05:57",
-      "equity": 2039.8741
-    },
-    {
-      "ts": "2026-11-03 13:44",
-      "equity": 2063.2827
-    },
-    {
       "ts": "2026-11-03 13:44",
       "equity": 2063.2827
     },
@@ -4314,6 +4302,18 @@
     {
       "ts": "2026-12-26 06:25",
       "equity": 2182.357
+    },
+    {
+      "ts": "2026-12-26 13:35",
+      "equity": 2185.0365
+    },
+    {
+      "ts": "2026-12-26 13:35",
+      "equity": 2185.0365
+    },
+    {
+      "ts": "2026-12-26 13:35",
+      "equity": 2185.0365
     }
   ],
   "stats": {
@@ -4321,9 +4321,9 @@
     "winning_trades": 35,
     "losing_trades": 55,
     "total_fees_paid": 59.129,
-    "runs": 1589,
+    "runs": 1590,
     "created_at": "2026-06-08 00:00:00",
-    "last_run": "2026-12-26 06:25:56",
+    "last_run": "2026-12-26 13:35:16",
     "best_trade_pct": 55.653,
     "worst_trade_pct": -33.628,
     "active_strategy": "long_short_momentum_v1",
